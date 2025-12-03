@@ -1,0 +1,13 @@
+# Nextflow and results
+work/
+.nextflow/
+results/
+
+# Python
+__pycache__/
+.venv/
+envs/
+
+# Editor/OS
+.DS_Store
+.idea/
